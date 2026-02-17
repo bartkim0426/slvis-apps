@@ -26,9 +26,9 @@
     <div class="container">
         <a href="index.html" class="back">&larr; Back to Slvis Apps</a>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: February 13, 2026</p>
+        <p class="updated">Last updated: February 17, 2026</p>
 
-        <p>This privacy policy applies to all apps developed by seulchan kim ("we", "us", or "our"), including Vocal Session, Focus Treats, dB Sound Meter, Simple Interval Timer, Brown Noise, SoundScape, FilmBox, GrassDay, Breath Flow, Baby Hush, FastBite, Sip Reminder, PackMate, Day Three, SplitEasy, Tappy Counter, and Days Until (collectively, the "Apps").</p>
+        <p>This privacy policy applies to all apps developed by seulchan kim ("we", "us", or "our"), including Vocal Session, Focus Treats, dB Sound Meter, Simple Interval Timer, Brown Noise, SoundScape, FilmBox, GrassDay, Breath Flow, Baby Hush, FastBite, Sip Reminder, PackMate, Day Three, SplitEasy, Tappy Counter, Days Until, SafeBite, FoodScore, and PetLog (collectively, the "Apps").</p>
 
         <h2>Our Commitment to Privacy</h2>
         <p>We believe in building apps that respect your privacy. Our apps are designed to work entirely on your device. We do not collect, store, transmit, or share any personal data whatsoever.</p>
@@ -90,6 +90,42 @@
         <div class="app-section">
             <h3>PackMate / SplitEasy</h3>
             <p>These utility apps operate entirely offline. All checklists, calculations, and settings are stored locally on your device.</p>
+        </div>
+
+        <div class="app-section">
+            <h3>FoodScore - Nutrition Scanner</h3>
+            <p>This app uses your device's camera to scan food product barcodes for nutrition analysis.</p>
+            <ul>
+                <li><strong>Camera access:</strong> The app requests camera permission to scan barcodes. This is the core functionality of the app.</li>
+                <li><strong>Network access:</strong> When a barcode is scanned, the app connects to the Open Food Facts open-source database (https://world.openfoodfacts.org) to retrieve product information including nutrition data, Nutri-Score, NOVA classification, and additive information. Only the barcode number is sent; no personal data is transmitted.</li>
+                <li><strong>Local storage:</strong> Your scan history, health goals, and preferences are stored locally on your device. No personal data is synced to any cloud service.</li>
+                <li><strong>No tracking:</strong> The app does not include any analytics, advertising SDKs, or tracking mechanisms.</li>
+            </ul>
+        </div>
+
+        <div class="app-section">
+            <h3>SafeBite - Allergy Scanner</h3>
+            <p>This app uses your device's camera to scan food product barcodes and ingredient labels.</p>
+            <ul>
+                <li><strong>Camera access:</strong> The app requests camera permission to scan barcodes and capture ingredient labels for OCR text recognition. This is the core functionality of the app.</li>
+                <li><strong>Network access:</strong> When a barcode is scanned, the app connects to the Open Food Facts open-source database (https://world.openfoodfacts.org) to retrieve product information including ingredients and allergen data. Only the barcode number is sent; no personal data is transmitted.</li>
+                <li><strong>On-device processing:</strong> OCR text recognition is performed entirely on your device using Apple's Vision framework. No images or text are sent to any server.</li>
+                <li><strong>Local storage:</strong> Your allergen profile, family profiles, and scan history are stored locally on your device. No personal data is synced to any cloud service.</li>
+                <li><strong>No tracking:</strong> The app does not include any analytics, advertising SDKs, or tracking mechanisms.</li>
+            </ul>
+        </div>
+
+
+        <div class="app-section">
+            <h3>PetLog - Pet Health Diary</h3>
+            <p>This app helps you track your pet's health records including vaccinations, vet visits, medications, weight, and daily diary entries.</p>
+            <ul>
+                <li><strong>Photo library access:</strong> The app may request access to your photo library to attach photos to diary entries. All photos are stored locally on your device.</li>
+                <li><strong>Notifications:</strong> The app sends local notifications for vaccination reminders and vet appointment reminders. No data is sent to any server for notifications.</li>
+                <li><strong>Local storage:</strong> All pet profiles, health records, vaccination schedules, weight history, vet cost records, and diary entries are stored locally on your device. No data is synced to any cloud service.</li>
+                <li><strong>No health data collection:</strong> Despite tracking pet health information, no data is ever transmitted off your device or shared with third parties.</li>
+                <li><strong>No tracking:</strong> The app does not include any analytics, advertising SDKs, or tracking mechanisms.</li>
+            </ul>
         </div>
 
         <h2>In-App Purchases</h2>
